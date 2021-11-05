@@ -50,7 +50,6 @@ Test your app by:-
 
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-AlbertCoyle27/blob/master/app213-products/Products%20Testing%20Stage%2001%20Screenshot.png)
 
-*this image should be replaced by a screen shot taken by the student*
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-

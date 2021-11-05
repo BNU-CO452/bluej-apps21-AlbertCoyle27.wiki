@@ -90,7 +90,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. A more accurate app model would account for the full range of 21 Core modules to be encountered by any student, in addition to the optional Year 3 modules they may choose to study.
+1. A more accurate app model would account for the full range of Core modules to be encountered by any student, in addition to the optional Year 3 modules they may choose to study.
 2. The variables representing each applicable course could be pre-existent within the Course class, negating the tedium of having to manually enter the course Code and Title.
 3. The app only offers a straightforward grade enumeration, rather than providing a full assessment of students' strengths and failures in the varying facets of each module they undertake. Such evaluation is absolutely required of the genuine grading scheme, of which this app serves as a pared-down imitation.
 4. This app, being just a model, lacks the proper support for the inclusion of the entire studentry of a single course. To do so, BlueJ would be made to produce over 70-80 individual Student objects, and the creator required to assign each one of those with their necessary values, a process which would result in the creation of a further excess of objects, which at some stage become unnavigable within BlueJ's framework.

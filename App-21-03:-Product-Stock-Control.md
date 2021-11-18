@@ -63,18 +63,16 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-AlbertCoyle27/blob/master/app213-products/Tests01.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()  
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-AlbertCoyle27/blob/master/app213-products/Tests02.txt)  
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
-1. Products added via Object-executed method to the StockList be automatically sorted by either alphabetical providence or specified keywords
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
+1. Products added via Object-executed method to the StockList could be automatically sorted by either alphabetical providence or specified keywords.
+2. The application lacks a method allowing for a user to fetch a product via keyword or fragmentary keyword input.
+3. The application could benefit from a function permitting the user to add several new products at one time, as a form of batch entry.
 4. Feature/Improvement/Limitation
 5. Feature/Improvement/Limitation

@@ -74,5 +74,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. Products added via Object-executed method to the StockList could be automatically sorted by either alphabetical providence or specified keywords.
 2. The application lacks a method allowing for a user to fetch a product via keyword or fragmentary keyword input.
 3. The application could benefit from a function permitting the user to add several new products at one time, as a form of batch entry.
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+4. The application could be improved via the inclusion of the ability to reset all stock values to a set integer (0 being preferable) in the event of numerous invalid stock values being registered in the system, for them to then be manually reconfigured by an administrator.
+5. In the event that a sale should fail due to factors that cannot be quantified by this system, it may be beneficiary for the user to be able to revert the stock list to a state prior to the last sale or purchase taking place, without being required to manually rebuild and re-enumerate to entirety of the list.

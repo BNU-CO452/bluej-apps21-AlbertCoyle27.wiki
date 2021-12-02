@@ -12,7 +12,7 @@ This application uses the **StockDemo**, **ProductList** and **Product** classes
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-AlbertCoyle27/blob/master/app214-stock/App21%2004%20Class%20Layout.PNG)
 
 ## Requirements
 ### "Running" a Java Program 
@@ -99,8 +99,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Amazon would desire a more refined and visually accessible user interface, given as their front-facing systems are utilised by thousands of workers with varying levels of understanding of the inner workings of the software employed. The purpose of each function must be clearly communicated and reinforced by sensible visual design.
+2. The app would need to be tested for its ability to manage high-volume product sales and purchases, accommodating product movements numbering in the hundreds of thousands, as this is more realistic a scenario for Amazon at any given time than sales under 1000 units. 
+3. A database search engine styled function, as is utilised in services such as Google or Amazon itself, would be a necessary addition for this app to be of much use to Amazon. The aforementioned volume of  products routinely handled by Amazon necessitates an expeditious process to be undertaken in their tabulation and stocktaking. Something so "simple" as a broad-netted search engine throwing a number of results based on a string value user input would serve to further expedite this process.
+4. Amazon may require a certain level of automation to be implemented into their software. As a company they are afforded a unique fiscal status that prevents their being mired in deliberation over restocks. Products that reliably sell on their end, likely to be perishable and electronic goods, may be routinely automatically restocked at either time intervals or in accordance to the stock of the item falling beneath a set unit value. These rules, as well as the manual-input devoid automated functions would need to be defined within the app by its developer.
+5. For this purpose, I would expand the functionality of the app to immediately suspend to sale of any given product, a circumstance which may arise if a product stocked by Amazon is found to be defective, of inefficient quality, or potentially harmful to consumers.

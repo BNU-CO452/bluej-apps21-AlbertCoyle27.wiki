@@ -84,7 +84,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 02 | Quit App | "quit" | Application ends |Application terminated, confirmation message displayed   |User still required to manually close terminal window. Perhaps this could be rendered part of the "quit" method execution |
 | 03 | Add Product | "add", new ID and name | Product added | Product is added from ID integer and name string values  |Method only serves to add one product at a time |
 | 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
+| 05 | Remove Product | "remove", existing ID | Product Removed |Product is removed via user entry of integer ID and string name values |Enacts a single function, will not remove more than one product per execution |
 | 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |

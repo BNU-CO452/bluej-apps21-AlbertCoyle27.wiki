@@ -60,7 +60,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-AlbertCoyle27/blob/master/app214-stock/Use%20Case%20Diagram%20Wiki%20Image.PNG)
+![UML: Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-AlbertCoyle27/blob/master/app214-stock/App2104%20Use%20Case%20Diagram%20Image.jpg)
 
 ### UML: Class Diagram (10 marks)
 
@@ -69,9 +69,7 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
-*The student must replace this UML diagram with their own class diagram!*
-
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-AlbertCoyle27/blob/master/app214-stock/App2104%20Class%20Diagram%20Image.jpg)   
 ## Testing
 
 ### Black Box Testing (10 marks)

@@ -80,7 +80,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed | Only manually added product is printed |Method should have been expanded to print items from StockList |
+| 01 | Print products | "print" | 10 Products printed | 10 Product entries are printed |Method called from StockDemo Class|
 | 02 | Quit App | "quit" | Application ends |Application terminated, confirmation message displayed   |User still required to manually close terminal window. Perhaps this could be rendered part of the "quit" method execution |
 | 03 | Add Product | "add", new ID and name | Product added | Product is added from ID integer and name string values  |Method only serves to add one product at a time |
 | 04 | Add Product | "add", existing ID | Error Message |  | |
